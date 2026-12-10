@@ -1,0 +1,9 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+torch==2.6.0+cpu; sys_platform != "darwin"
+torch==2.6.0; sys_platform == "darwin"
+torchvision==0.21.0+cpu; sys_platform != "darwin"
+torchvision==0.21.0; sys_platform == "darwin"
+ultralytics==8.4.232
+opencv-python==4.11.0.86
+lap==0.5.12

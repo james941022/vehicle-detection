@@ -1,0 +1,11 @@
+# YOLO11 分割微調資料集設定範例（car、motorcycle 兩類）
+# 可搭配 auto_label.py 自動產生資料集，或放入自行標註的資料。
+
+path: ./datasets/auto_labeled  # 資料集根目錄（相對於執行目錄或絕對路徑）
+train: images/train            # 訓練圖片資料夾（相對於 path）
+val: images/train              # 驗證圖片資料夾（若有獨立驗證集可改為 images/val）
+
+# 類別名稱（索引須從 0 開始且連續）
+names:
+  0: car
+  1: motorcycle

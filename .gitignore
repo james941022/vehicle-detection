@@ -1,0 +1,30 @@
+# Python / Virtual Environments
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Model Weights
+*.pt
+*.pth
+*.onnx
+*.engine
+
+# Outputs & Training Runs
+outputs/
+runs/
+datasets/
+*.mp4
+*.mov
+*.avi
+*.mkv
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
